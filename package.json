@@ -1,1 +1,20 @@
-{"name":"3dresearch","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"vite","build":"vite build","preview":"vite preview","test":"node scripts/check-data.mjs"},"dependencies":{"@fontsource-variable/archivo":"^5.3.1","three":"^0.188.0"},"devDependencies":{"vite":"^8.4.5"}}
+{
+  "name": "3dresearch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node scripts/check-data.mjs",
+    "build:pages": "vite build --base=./ --outDir docs --emptyOutDir && node -e \"require('fs').writeFileSync('docs/.nojekyll','')\""
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.5"
+  }
+}

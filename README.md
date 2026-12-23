@@ -25,6 +25,10 @@ npm run build    # tạo bản phát hành trong dist/
 
 Vào <https://vercel.com/new>, chọn team `nute1`, import repo này rồi bấm Deploy. Cấu hình có sẵn trong `vercel.json`. Từ đó mỗi lần push lên `main`, Vercel tự deploy lại.
 
+## GitHub Pages
+
+Bản đã build nằm trong `docs/`. Vào Settings, Pages, chọn nhánh `main` và thư mục `/docs`. Sau khi sửa mã nguồn, chạy `npm run build:pages` rồi commit lại thư mục `docs/`.
+
 ## Dữ liệu
 
 `src/data/works.js`, lấy từ [OpenAlex](https://openalex.org) ngày 23/12/2026. Mỗi công trình một dòng; thêm bài mới thì thêm một dòng, sửa số lượng trong `scripts/check-data.mjs` và chạy `npm test`.
