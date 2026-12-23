@@ -125,7 +125,7 @@ function tag(text, cls, pos, color, dy = 0, pri = 0, start = false) {
   labels.append(e); tags.push({ e, pos, dy, pri, start, w: e.offsetWidth, h: e.offsetHeight });
 }
 function buildLabels() {
-  labels.replaceChildren(); tags = [];
+  labels.replaceChildren(); tags = []; if (!renderer) return;
   if (state.mode === 'time') {
     for (let y = L.Y0; y <= L.Y1; y++) tag(y, 'yr', new THREE.Vector3(L.xOf(y), -L.RING - 11, L.RING + 7), null, 0, y % 5 ? 1 : 3);
     for (const [k, t] of Object.entries(TOPICS)) {
